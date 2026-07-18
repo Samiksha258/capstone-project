@@ -11,6 +11,11 @@ This repository contains my capstone project.
 - Express
 - MongoDB
 
+## Features
+
+- Project setup
+- Documentation
+
 ## Folder Structure
 
 ```
