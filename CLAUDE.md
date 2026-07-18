@@ -7,6 +7,10 @@
 - Express
 - MongoDB
 
+## Naming
+
+Use PascalCase for React components.
+
 ## Coding Conventions
 
 - Use meaningful variable names.
